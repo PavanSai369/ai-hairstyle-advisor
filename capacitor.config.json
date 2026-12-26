@@ -1,0 +1,11 @@
+{
+  "appId": "com.pavansaiai.hairstyle",
+  "appName": "AI Hairstyle Advisor",
+  "webDir": "out",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "webContentsDebuggingEnabled": false
+  }
+}

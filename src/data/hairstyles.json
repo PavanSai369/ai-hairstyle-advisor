@@ -1,0 +1,1521 @@
+[
+  {
+    "id": "textured-crop",
+    "name": "Textured Crop",
+    "category": "crop",
+    "lengths": [
+      "short"
+    ],
+    "faceShapeWeights": {
+      "oval": 0.96,
+      "round": 0.9,
+      "square": 0.88,
+      "diamond": 0.72,
+      "heart": 0.78,
+      "oblong": 0.86
+    },
+    "hairTypeWeights": {
+      "straight": 0.94,
+      "wavy": 0.98,
+      "curly": 0.86,
+      "coily": 0.68
+    },
+    "densityWeights": {
+      "thin": 0.82,
+      "medium": 0.96,
+      "thick": 0.92
+    },
+    "maintenanceWeights": {
+      "low": 0.97,
+      "medium": 0.9,
+      "high": 0.55
+    },
+    "hairlineWeights": {
+      "receding": 0.92,
+      "high": 0.88,
+      "low": 0.84,
+      "balanced": 0.96
+    },
+    "beardFriendly": true,
+    "stylingMinutes": 3,
+    "products": [
+      "matte clay",
+      "dry texture spray",
+      "light hold hairspray"
+    ],
+    "whyItWorks": {
+      "oval": "A slightly longer, textured fringe softens the hairline without disturbing balanced proportions.",
+      "round": "Angular, choppy texture on top adds vertical lift that lengthens a near-1.09 length-to-width ratio.",
+      "square": "Soft, broken-up fringe takes the edge off a strong 123° jaw without adding side bulk.",
+      "oblong": "Keeps the sides neat while a forward fringe breaks up the vertical line."
+    },
+    "geometryNote": "Forward-fall texture creates soft diagonal lines that counteract width at the cheekbones and jaw.",
+    "avoidStyles": [
+      {
+        "name": "Heavy blunt horizontal fringe",
+        "reason": "Flattens the balanced L:W ratio and hides the forehead's natural proportion."
+      },
+      {
+        "name": "Very tight, high-volume sides with flat crown",
+        "reason": "Distorts the gentle oval contour into a top-heavy rectangle."
+      }
+    ],
+    "barber": {
+      "guardNumbers": "Sides #1–#2 guard, top #4–#5 guard",
+      "fadeOrTaper": "Low skin taper, soft behind the ear",
+      "topLength": "1.5–2 in (4–5 cm) forward-falling",
+      "layering": "Point-cut fringe, blunt-natural perimeter, no hard line",
+      "stylingScript": "Ask for a textured French-style crop: short tapered sides, a slightly longer choppy top that falls forward over the forehead, and point-cutting throughout to remove weight."
+    },
+    "visualPrompt": "Short tapered sides with a choppy forward-falling textured top, natural matte finish"
+  },
+  {
+    "id": "classic-side-part",
+    "name": "Classic Side Part",
+    "category": "part",
+    "lengths": [
+      "short",
+      "medium"
+    ],
+    "faceShapeWeights": {
+      "oval": 0.99,
+      "round": 0.76,
+      "square": 0.93,
+      "diamond": 0.84,
+      "heart": 0.9,
+      "oblong": 0.82
+    },
+    "hairTypeWeights": {
+      "straight": 0.98,
+      "wavy": 0.9,
+      "curly": 0.62,
+      "coily": 0.52
+    },
+    "densityWeights": {
+      "thin": 0.85,
+      "medium": 0.96,
+      "thick": 0.9
+    },
+    "maintenanceWeights": {
+      "low": 0.78,
+      "medium": 0.96,
+      "high": 0.88
+    },
+    "hairlineWeights": {
+      "receding": 0.72,
+      "high": 0.78,
+      "low": 0.92,
+      "balanced": 0.98
+    },
+    "beardFriendly": true,
+    "stylingMinutes": 6,
+    "products": [
+      "pomade",
+      "light-hold cream",
+      "wide-tooth comb"
+    ],
+    "whyItWorks": {
+      "oval": "The clean diagonal part complements near-ideal 1.16 L:W and 1.27 cheek-to-jaw balance.",
+      "square": "A soft side sweep breaks the horizontal jaw line with a controlled diagonal.",
+      "heart": "Swept volume on the wider temple side balances the narrow chin."
+    },
+    "geometryNote": "An off-center diagonal part introduces asymmetry that softens angular jaws while preserving symmetry of proportion.",
+    "avoidStyles": [
+      {
+        "name": "Heavy blunt horizontal fringe",
+        "reason": "Flattens the balanced L:W ratio and hides the forehead's natural proportion."
+      },
+      {
+        "name": "Very tight, high-volume sides with flat crown",
+        "reason": "Distorts the gentle oval contour into a top-heavy rectangle."
+      }
+    ],
+    "barber": {
+      "guardNumbers": "Sides #2–#3 guard, top #4–#6 guard",
+      "fadeOrTaper": "Classic scissor taper, natural hairline (no harsh edge)",
+      "topLength": "2.5–3 in (6–7.5 cm) combed over",
+      "layering": "Minimal layering, weight line on the long side",
+      "stylingScript": "Ask for a classic side part with a natural tapered silhouette — no skin fade. Keep 2.5 to 3 inches on top so it combs cleanly to one side with a defined but soft part."
+    },
+    "visualPrompt": "Neat side-parted short hair with a soft tapered side and glossy sweep"
+  },
+  {
+    "id": "skin-fade-brush-back",
+    "name": "Skin Fade & Brush Back",
+    "category": "fade",
+    "lengths": [
+      "short"
+    ],
+    "faceShapeWeights": {
+      "oval": 0.92,
+      "round": 0.96,
+      "square": 0.8,
+      "diamond": 0.76,
+      "heart": 0.74,
+      "oblong": 0.78
+    },
+    "hairTypeWeights": {
+      "straight": 0.95,
+      "wavy": 0.92,
+      "curly": 0.84,
+      "coily": 0.78
+    },
+    "densityWeights": {
+      "thin": 0.72,
+      "medium": 0.94,
+      "thick": 0.98
+    },
+    "maintenanceWeights": {
+      "low": 0.65,
+      "medium": 0.92,
+      "high": 0.98
+    },
+    "hairlineWeights": {
+      "receding": 0.55,
+      "high": 0.62,
+      "low": 0.92,
+      "balanced": 0.95
+    },
+    "beardFriendly": true,
+    "stylingMinutes": 7,
+    "products": [
+      "matte pomade",
+      "sea salt spray",
+      "blow dryer"
+    ],
+    "whyItWorks": {
+      "round": "Adding height at the crown raises the visual L:W ratio toward the 1.16 oval ideal.",
+      "oval": "A controlled high-top lift keeps proportions balanced while adding modern edge."
+    },
+    "geometryNote": "Vertical lift at the crown and tightly reduced side volume elongate compact faces.",
+    "avoidStyles": [
+      {
+        "name": "Wide blunt bob at cheek level",
+        "reason": "Adds width across the cheekbones, reinforcing a near-1.09 length-to-width ratio."
+      },
+      {
+        "name": "Sleek center-part with flat sides",
+        "reason": "Creates a horizontal silhouette that emphasizes roundness instead of adding height."
+      }
+    ],
+    "barber": {
+      "guardNumbers": "Fade from bald to #1 guard, top #4–#5 guard",
+      "fadeOrTaper": "Mid-to-high skin fade with a soft temple blend",
+      "topLength": "2.5–3 in (6–7.5 cm) brushed back",
+      "layering": "Uniform top length, slight crown lift, no heavy layering",
+      "stylingScript": "Ask for a mid skin fade blended into 2.5–3 inches on top, brushed straight back with a slight lift at the front. Keep the temple blend soft so it does not exaggerate a receding hairline."
+    },
+    "visualPrompt": "High-contrast skin fade with a voluminous brush-back top"
+  },
+  {
+    "id": "french-crop-fringe",
+    "name": "French Crop with Full Fringe",
+    "category": "crop",
+    "lengths": [
+      "short"
+    ],
+    "faceShapeWeights": {
+      "oval": 0.9,
+      "round": 0.84,
+      "square": 0.82,
+      "diamond": 0.86,
+      "heart": 0.96,
+      "oblong": 0.96
+    },
+    "hairTypeWeights": {
+      "straight": 0.98,
+      "wavy": 0.9,
+      "curly": 0.66,
+      "coily": 0.55
+    },
+    "densityWeights": {
+      "thin": 0.9,
+      "medium": 0.95,
+      "thick": 0.86
+    },
+    "maintenanceWeights": {
+      "low": 0.98,
+      "medium": 0.88,
+      "high": 0.5
+    },
+    "hairlineWeights": {
+      "receding": 0.98,
+      "high": 0.96,
+      "low": 0.78,
+      "balanced": 0.92
+    },
+    "beardFriendly": false,
+    "stylingMinutes": 2,
+    "products": [
+      "matte clay",
+      "dry shampoo",
+      "texturizing powder"
+    ],
+    "whyItWorks": {
+      "heart": "A blunt, horizontally weighted fringe narrows the visual forehead width (FCR >1.00).",
+      "oblong": "The straight-across fringe visually shortens a high L:W ratio (>1.24).",
+      "diamond": "Full bangs reduce the visual forehead gap between narrow temples and cheekbones."
+    },
+    "geometryNote": "A horizontal fringe creates a visual horizontal break that reduces apparent vertical length and forehead exposure.",
+    "avoidStyles": [
+      {
+        "name": "Long sleek center part with no fringe",
+        "reason": "Extends the already high L:W ratio (>1.24) into a taller vertical line."
+      },
+      {
+        "name": "Tight, flat sides with tall quiff",
+        "reason": "Adds vertical height at the crown while removing side width — the wrong direction for an oblong face."
+      }
+    ],
+    "barber": {
+      "guardNumbers": "Sides #1–#2 guard, top #3–#4 guard",
+      "fadeOrTaper": "Low taper, blunt natural hairline",
+      "topLength": "1.5–2 in (4–5 cm) blunt fringe",
+      "layering": "Blunt straight fringe, point-cut only the ends",
+      "stylingScript": "Ask for a short low taper with a blunt, straight-across fringe sitting just above the eyebrows. Keep the perimeter slightly textured so it is not a rigid bowl cut."
+    },
+    "visualPrompt": "Short low-tapered cut with a blunt straight-across fringe"
+  },
+  {
+    "id": "curtain-bangs-layers",
+    "name": "Curtain Bangs & Mid-Length Layers",
+    "category": "bangs",
+    "lengths": [
+      "medium",
+      "long"
+    ],
+    "faceShapeWeights": {
+      "oval": 0.97,
+      "round": 0.82,
+      "square": 0.96,
+      "diamond": 0.9,
+      "heart": 0.95,
+      "oblong": 0.94
+    },
+    "hairTypeWeights": {
+      "straight": 0.94,
+      "wavy": 1.0,
+      "curly": 0.82,
+      "coily": 0.58
+    },
+    "densityWeights": {
+      "thin": 0.88,
+      "medium": 0.98,
+      "thick": 0.94
+    },
+    "maintenanceWeights": {
+      "low": 0.62,
+      "medium": 0.96,
+      "high": 0.86
+    },
+    "hairlineWeights": {
+      "receding": 0.62,
+      "high": 0.84,
+      "low": 0.92,
+      "balanced": 0.98
+    },
+    "beardFriendly": false,
+    "stylingMinutes": 8,
+    "products": [
+      "lightweight mousse",
+      "round brush",
+      "flexible-hold hairspray"
+    ],
+    "whyItWorks": {
+      "oval": "Soft face-framing layers follow the natural oval contour without adding bulk.",
+      "square": "Curve-framing curtain pieces soften a strong gonion and broad chin angle.",
+      "heart": "Parted bangs break up the wide forehead while mid-length layers add chin width.",
+      "oblong": "A swept fringe shortens the vertical line while layers add lateral volume."
+    },
+    "geometryNote": "Parted bangs create soft diagonal arcs across the forehead and cheeks that soften angular jaw angles (~123°) and reduce vertical length.",
+    "avoidStyles": [
+      {
+        "name": "Sharp buzz cut with hard line-up",
+        "reason": "Exposes and accentuates the already wide bigonial line and ~123° mandibular angle."
+      },
+      {
+        "name": "Blunt, straight-across chin-level bob",
+        "reason": "Echoes the horizontal jawline and makes the lower face look boxier."
+      }
+    ],
+    "barber": {
+      "guardNumbers": "No clippers; scissor-only",
+      "fadeOrTaper": "Soft internal layering, no harsh perimeter",
+      "topLength": "Mid-length to collarbone",
+      "layering": "Face-framing curtain layers starting at the cheekbone, 20–30° angle",
+      "stylingScript": "Ask for curtain bangs parted in the center that skim the cheekbones, blended into long face-framing layers. Keep weight at the jaw level and avoid blunt horizontal ends."
+    },
+    "visualPrompt": "Center-parted swept bangs blended into soft face-framing mid-length layers"
+  },
+  {
+    "id": "layered-bob",
+    "name": "Layered Bob",
+    "category": "bob",
+    "lengths": [
+      "short",
+      "medium"
+    ],
+    "faceShapeWeights": {
+      "oval": 0.98,
+      "round": 0.88,
+      "square": 0.92,
+      "diamond": 0.96,
+      "heart": 0.94,
+      "oblong": 0.86
+    },
+    "hairTypeWeights": {
+      "straight": 0.96,
+      "wavy": 0.98,
+      "curly": 0.88,
+      "coily": 0.72
+    },
+    "densityWeights": {
+      "thin": 0.9,
+      "medium": 0.98,
+      "thick": 0.9
+    },
+    "maintenanceWeights": {
+      "low": 0.8,
+      "medium": 0.98,
+      "high": 0.78
+    },
+    "hairlineWeights": {
+      "receding": 0.68,
+      "high": 0.88,
+      "low": 0.94,
+      "balanced": 0.98
+    },
+    "beardFriendly": false,
+    "stylingMinutes": 7,
+    "products": [
+      "volumizing spray",
+      "light cream",
+      "round brush"
+    ],
+    "whyItWorks": {
+      "diamond": "Chin-to-jaw-length fullness adds width at the narrow jaw to balance prominent cheekbones (CJR >1.30).",
+      "oval": "The classic jaw-grazing bob mirrors an ideal 1.16 L:W ratio.",
+      "heart": "Ending at the jaw adds the missing lower-face width below a tapered chin."
+    },
+    "geometryNote": "Internal layers remove interior weight so the perimeter can add width exactly at the narrowest horizontal band of the face.",
+    "avoidStyles": [
+      {
+        "name": "Wide blunt bob at cheek level",
+        "reason": "Adds width across the cheekbones, reinforcing a near-1.09 length-to-width ratio."
+      },
+      {
+        "name": "Sleek center-part with flat sides",
+        "reason": "Creates a horizontal silhouette that emphasizes roundness instead of adding height."
+      }
+    ],
+    "barber": {
+      "guardNumbers": "Scissor-only, no clippers",
+      "fadeOrTaper": "Soft graduated internal layers",
+      "topLength": "Jaw to just below chin",
+      "layering": "Point-cut ends, invisible layers, slight A-line forward",
+      "stylingScript": "Ask for a jaw-length layered bob with internal weight removal and softly point-cut ends. Avoid a heavy blunt line if your jaw is wide; keep the length just past the chin instead."
+    },
+    "visualPrompt": "Jaw-length bob with soft internal layers and gently point-cut ends"
+  },
+  {
+    "id": "blunt-side-sweep-bob",
+    "name": "Blunt Bob with Side Sweep",
+    "category": "bob",
+    "lengths": [
+      "short",
+      "medium"
+    ],
+    "faceShapeWeights": {
+      "oval": 0.94,
+      "round": 0.58,
+      "square": 0.62,
+      "diamond": 0.88,
+      "heart": 0.84,
+      "oblong": 0.9
+    },
+    "hairTypeWeights": {
+      "straight": 1.0,
+      "wavy": 0.86,
+      "curly": 0.56,
+      "coily": 0.44
+    },
+    "densityWeights": {
+      "thin": 0.88,
+      "medium": 0.96,
+      "thick": 0.9
+    },
+    "maintenanceWeights": {
+      "low": 0.74,
+      "medium": 0.96,
+      "high": 0.84
+    },
+    "hairlineWeights": {
+      "receding": 0.6,
+      "high": 0.84,
+      "low": 0.94,
+      "balanced": 0.96
+    },
+    "beardFriendly": false,
+    "stylingMinutes": 6,
+    "products": [
+      "heat protectant",
+      "flat iron",
+      "shine serum"
+    ],
+    "whyItWorks": {
+      "oval": "A sharp, clean perimeter highlights balanced cheek-to-jaw proportions.",
+      "oblong": "A strong horizontal end line visually truncates a longer face."
+    },
+    "geometryNote": "The crisp horizontal perimeter and deep side sweep create a width accent at cheek level — best when the jaw is not already wide.",
+    "avoidStyles": [
+      {
+        "name": "Wide blunt bob at cheek level",
+        "reason": "Adds width across the cheekbones, reinforcing a near-1.09 length-to-width ratio."
+      },
+      {
+        "name": "Sleek center-part with flat sides",
+        "reason": "Creates a horizontal silhouette that emphasizes roundness instead of adding height."
+      }
+    ],
+    "barber": {
+      "guardNumbers": "Scissor-only blunt cut",
+      "fadeOrTaper": "No layering, clean blunt perimeter",
+      "topLength": "Chin to just below chin",
+      "layering": "Single blunt line with a deep side part; ends point-cut 2 mm only",
+      "stylingScript": "Ask for a precise chin-length blunt bob with no internal layers and a deep side part. Keep the ends sharp and healthy, and avoid any flicking at the jaw."
+    },
+    "visualPrompt": "Sleek chin-length blunt bob with a deep side part and sharp horizontal ends"
+  },
+  {
+    "id": "soft-shag-wolf",
+    "name": "Soft Shag / Wolf Cut",
+    "category": "layers",
+    "lengths": [
+      "short",
+      "medium"
+    ],
+    "faceShapeWeights": {
+      "oval": 0.9,
+      "round": 0.92,
+      "square": 0.9,
+      "diamond": 0.88,
+      "heart": 0.94,
+      "oblong": 0.92
+    },
+    "hairTypeWeights": {
+      "straight": 0.86,
+      "wavy": 1.0,
+      "curly": 0.94,
+      "coily": 0.72
+    },
+    "densityWeights": {
+      "thin": 0.86,
+      "medium": 0.96,
+      "thick": 0.98
+    },
+    "maintenanceWeights": {
+      "low": 0.72,
+      "medium": 0.94,
+      "high": 0.86
+    },
+    "hairlineWeights": {
+      "receding": 0.72,
+      "high": 0.92,
+      "low": 0.9,
+      "balanced": 0.96
+    },
+    "beardFriendly": false,
+    "stylingMinutes": 10,
+    "products": [
+      "sea salt spray",
+      "curl cream",
+      "diffuser"
+    ],
+    "whyItWorks": {
+      "round": "Crown layering builds vertical height while wispy ends avoid widening the cheeks.",
+      "oblong": "Wispy fringe and cheek-level layers interrupt the vertical silhouette.",
+      "heart": "Fullness around the jaw balances a narrow, pointed chin."
+    },
+    "geometryNote": "Staggered crown layers lift vertically and face-framing pieces add selective width without a heavy horizontal band.",
+    "avoidStyles": [
+      {
+        "name": "Wide blunt bob at cheek level",
+        "reason": "Adds width across the cheekbones, reinforcing a near-1.09 length-to-width ratio."
+      },
+      {
+        "name": "Sleek center-part with flat sides",
+        "reason": "Creates a horizontal silhouette that emphasizes roundness instead of adding height."
+      }
+    ],
+    "barber": {
+      "guardNumbers": "Scissor + razor texturizing",
+      "fadeOrTaper": "Heavy crown layering, razored internal texture",
+      "topLength": "Crown 3–4 in, ends collarbone",
+      "layering": "Short choppy crown layers blended into long wispy face-framing pieces",
+      "stylingScript": "Ask for a modern shag with short, airy layers at the crown, heavy texturizing through the mid-lengths, and wispy curtain fringe. Keep the ends razor-feathered, not blunt."
+    },
+    "visualPrompt": "Shaggy multi-length cut with choppy crown layers and wispy face-framing fringe"
+  },
+  {
+    "id": "long-layered-waves",
+    "name": "Long Layered Waves",
+    "category": "long",
+    "lengths": [
+      "long"
+    ],
+    "faceShapeWeights": {
+      "oval": 0.98,
+      "round": 0.72,
+      "square": 0.9,
+      "diamond": 0.84,
+      "heart": 0.88,
+      "oblong": 0.66
+    },
+    "hairTypeWeights": {
+      "straight": 0.8,
+      "wavy": 1.0,
+      "curly": 0.9,
+      "coily": 0.66
+    },
+    "densityWeights": {
+      "thin": 0.84,
+      "medium": 0.98,
+      "thick": 0.96
+    },
+    "maintenanceWeights": {
+      "low": 0.8,
+      "medium": 0.98,
+      "high": 0.8
+    },
+    "hairlineWeights": {
+      "receding": 0.68,
+      "high": 0.86,
+      "low": 0.94,
+      "balanced": 0.98
+    },
+    "beardFriendly": false,
+    "stylingMinutes": 9,
+    "products": [
+      "sea salt spray",
+      "leave-in conditioner",
+      "curl-defining cream"
+    ],
+    "whyItWorks": {
+      "oval": "Long, soft layers follow the oval contour without fighting its balanced L:W ratio.",
+      "square": "Soft S-waves and face-framing layers curve around a wide gonion."
+    },
+    "geometryNote": "Long vertical layers preserve an elongated, soft silhouette while gentle waves introduce curves that soften angular jawlines.",
+    "avoidStyles": [
+      {
+        "name": "Long sleek center part with no fringe",
+        "reason": "Extends the already high L:W ratio (>1.24) into a taller vertical line."
+      },
+      {
+        "name": "Tight, flat sides with tall quiff",
+        "reason": "Adds vertical height at the crown while removing side width — the wrong direction for an oblong face."
+      }
+    ],
+    "barber": {
+      "guardNumbers": "Scissor-only",
+      "fadeOrTaper": "Long, seamless layers, no blunt bench cut",
+      "topLength": "Shoulder to mid-back",
+      "layering": "Long face-framing layers starting below the cheekbone, minimal texturizing",
+      "stylingScript": "Ask for longLayers blended seamlessly below the cheekbones, keeping most of your length. Avoid a one-length blunt cut and avoid short layers around the crown."
+    },
+    "visualPrompt": "Long flowing hair with soft, seamless face-framing layers and loose waves"
+  },
+  {
+    "id": "face-framing-layers",
+    "name": "Face-Framing Layers",
+    "category": "layers",
+    "lengths": [
+      "medium",
+      "long"
+    ],
+    "faceShapeWeights": {
+      "oval": 0.96,
+      "round": 0.86,
+      "square": 0.95,
+      "diamond": 0.92,
+      "heart": 0.92,
+      "oblong": 0.9
+    },
+    "hairTypeWeights": {
+      "straight": 0.96,
+      "wavy": 0.98,
+      "curly": 0.86,
+      "coily": 0.66
+    },
+    "densityWeights": {
+      "thin": 0.92,
+      "medium": 0.98,
+      "thick": 0.9
+    },
+    "maintenanceWeights": {
+      "low": 0.82,
+      "medium": 0.98,
+      "high": 0.76
+    },
+    "hairlineWeights": {
+      "receding": 0.7,
+      "high": 0.9,
+      "low": 0.94,
+      "balanced": 0.98
+    },
+    "beardFriendly": false,
+    "stylingMinutes": 7,
+    "products": [
+      "lightweight mousse",
+      "round brush",
+      "anti-frizz serum"
+    ],
+    "whyItWorks": {
+      "square": "Curved forward pieces drape over the gonion, visually rounding a ~123° jaw angle.",
+      "diamond": "Length ending at the jawline adds width below prominent cheekbones.",
+      "heart": "Cheek-to-chin framing softens the lower-face taper."
+    },
+    "geometryNote": "Targeted layers that end at the jaw or chin add width precisely where CJR >1.15 makes the face narrowest.",
+    "avoidStyles": [
+      {
+        "name": "Sharp buzz cut with hard line-up",
+        "reason": "Exposes and accentuates the already wide bigonial line and ~123° mandibular angle."
+      },
+      {
+        "name": "Blunt, straight-across chin-level bob",
+        "reason": "Echoes the horizontal jawline and makes the lower face look boxier."
+      }
+    ],
+    "barber": {
+      "guardNumbers": "Scissor-only",
+      "fadeOrTaper": "Invisible internal layering",
+      "topLength": "Collarbone to mid-back",
+      "layering": "Two to three face-framing layers cut at cheekbone, jaw and chin length",
+      "stylingScript": "Ask to keep your overall length but add 2–3 face-framing layers that hit at the cheekbone, jaw and chin. Blend the interior invisibly so the back stays full."
+    },
+    "visualPrompt": "Long hair with curved face-framing layers ending around the jaw and chin"
+  },
+  {
+    "id": "textured-quiff",
+    "name": "Textured Quiff",
+    "category": "textured",
+    "lengths": [
+      "short"
+    ],
+    "faceShapeWeights": {
+      "oval": 0.95,
+      "round": 0.94,
+      "square": 0.86,
+      "diamond": 0.8,
+      "heart": 0.82,
+      "oblong": 0.75
+    },
+    "hairTypeWeights": {
+      "straight": 0.96,
+      "wavy": 0.94,
+      "curly": 0.74,
+      "coily": 0.6
+    },
+    "densityWeights": {
+      "thin": 0.82,
+      "medium": 0.98,
+      "thick": 0.94
+    },
+    "maintenanceWeights": {
+      "low": 0.56,
+      "medium": 0.94,
+      "high": 0.98
+    },
+    "hairlineWeights": {
+      "receding": 0.62,
+      "high": 0.66,
+      "low": 0.92,
+      "balanced": 0.96
+    },
+    "beardFriendly": true,
+    "stylingMinutes": 8,
+    "products": [
+      "matte clay",
+      "sea salt spray",
+      "medium-hold hairspray"
+    ],
+    "whyItWorks": {
+      "round": "Lifted front height and tapered sides push L:W from ~1.09 toward the oval ideal.",
+      "oval": "Controlled forward lift adds structure without changing the balanced ratio."
+    },
+    "geometryNote": "Elevated front volume lengthens the face vertically while tight sides trim horizontal width — ideal for compact ratios.",
+    "avoidStyles": [
+      {
+        "name": "Wide blunt bob at cheek level",
+        "reason": "Adds width across the cheekbones, reinforcing a near-1.09 length-to-width ratio."
+      },
+      {
+        "name": "Sleek center-part with flat sides",
+        "reason": "Creates a horizontal silhouette that emphasizes roundness instead of adding height."
+      }
+    ],
+    "barber": {
+      "guardNumbers": "Sides #1–#2 guard, top #4–#5 guard",
+      "fadeOrTaper": "Low-to-mid skin taper",
+      "topLength": "2.5–3.5 in (6–9 cm) at the front",
+      "layering": "Scissor-cut length graduation from front to crown, textured ends",
+      "stylingScript": "Ask for a tapered side and back with 2.5–3.5 inches on top, graduated shorter toward the crown, and a textured (not slicked) quiff that lifts up and slightly back."
+    },
+    "visualPrompt": "Short tapered sides with a lifted, textured forward quiff"
+  },
+  {
+    "id": "low-taper-buzz",
+    "name": "Low Taper Buzz with Soft Line-Up",
+    "category": "fade",
+    "lengths": [
+      "short"
+    ],
+    "faceShapeWeights": {
+      "oval": 0.86,
+      "round": 0.8,
+      "square": 0.62,
+      "diamond": 0.72,
+      "heart": 0.76,
+      "oblong": 0.84
+    },
+    "hairTypeWeights": {
+      "straight": 0.92,
+      "wavy": 0.9,
+      "curly": 0.88,
+      "coily": 0.84
+    },
+    "densityWeights": {
+      "thin": 0.72,
+      "medium": 0.94,
+      "thick": 0.98
+    },
+    "maintenanceWeights": {
+      "low": 1.0,
+      "medium": 0.8,
+      "high": 0.42
+    },
+    "hairlineWeights": {
+      "receding": 0.84,
+      "high": 0.8,
+      "low": 0.88,
+      "balanced": 0.94
+    },
+    "beardFriendly": true,
+    "stylingMinutes": 1,
+    "products": [
+      "light scalp moisturizer",
+      "SPF 30",
+      "soft beard oil"
+    ],
+    "whyItWorks": {
+      "oval": "The even buzz displays an already balanced bone structure cleanly.",
+      "oblong": "Uniform short length avoids adding any crown height to a long face."
+    },
+    "geometryNote": "A uniform short cut removes added volume, working best when bone structure is already balanced and jaw width is not pronounced.",
+    "avoidStyles": [
+      {
+        "name": "Sharp buzz cut with hard line-up",
+        "reason": "Exposes and accentuates the already wide bigonial line and ~123° mandibular angle."
+      },
+      {
+        "name": "Blunt, straight-across chin-level bob",
+        "reason": "Echoes the horizontal jawline and makes the lower face look boxier."
+      }
+    ],
+    "barber": {
+      "guardNumbers": "Single #1 or #2 guard all over",
+      "fadeOrTaper": "Low taper only at the nape and sideburns",
+      "topLength": "3–6 mm uniform",
+      "layering": "No layering; feather-soft hairline rather than a razor-sharp box edge",
+      "stylingScript": "Ask for a uniform #1 or #2 buzz with a subtle low taper at the nape and a natural, softened hairline — avoid a sharp razor line-up if your jaw is angular."
+    },
+    "visualPrompt": "Ultra-short uniform buzz cut with a subtle low nape taper"
+  },
+  {
+    "id": "curly-top-taper",
+    "name": "Curly Top with Tapered Sides",
+    "category": "textured",
+    "lengths": [
+      "short"
+    ],
+    "faceShapeWeights": {
+      "oval": 0.95,
+      "round": 0.9,
+      "square": 0.88,
+      "diamond": 0.84,
+      "heart": 0.86,
+      "oblong": 0.84
+    },
+    "hairTypeWeights": {
+      "straight": 0.38,
+      "wavy": 0.72,
+      "curly": 1.0,
+      "coily": 0.88
+    },
+    "densityWeights": {
+      "thin": 0.78,
+      "medium": 0.94,
+      "thick": 1.0
+    },
+    "maintenanceWeights": {
+      "low": 0.92,
+      "medium": 0.94,
+      "high": 0.66
+    },
+    "hairlineWeights": {
+      "receding": 0.86,
+      "high": 0.86,
+      "low": 0.86,
+      "balanced": 0.96
+    },
+    "beardFriendly": true,
+    "stylingMinutes": 4,
+    "products": [
+      "leave-in conditioner",
+      "curl cream",
+      "wide-tooth comb"
+    ],
+    "whyItWorks": {
+      "round": "Curl volume on top adds needed height without widening the cheeks.",
+      "square": "Soft curly perimeter rounds off a strong angular jawline.",
+      "oval": "Natural curl volume keeps proportions balanced with minimal daily work."
+    },
+    "geometryNote": "Defined curl clusters create vertical volume and a soft, irregular outline that rounds angular jaw angles and lifts compact faces.",
+    "avoidStyles": [
+      {
+        "name": "Wide blunt bob at cheek level",
+        "reason": "Adds width across the cheekbones, reinforcing a near-1.09 length-to-width ratio."
+      },
+      {
+        "name": "Sleek center-part with flat sides",
+        "reason": "Creates a horizontal silhouette that emphasizes roundness instead of adding height."
+      }
+    ],
+    "barber": {
+      "guardNumbers": "Sides #1–#2 guard, top #4–#6 guard",
+      "fadeOrTaper": "Low taper, curved natural hairline",
+      "topLength": "2–3 in (5–7.5 cm) on top",
+      "layering": "Dry-cut curls individually for shape; no blunt scissor line",
+      "stylingScript": "Ask for a low taper on the sides and back, leaving 2–3 inches of curly length on top. Cut the curls dry, one by one, to keep natural definition and avoid a boxy silhouette."
+    },
+    "visualPrompt": "Short low-tapered sides with defined, voluminous curls on top"
+  },
+  {
+    "id": "coily-twist-out",
+    "name": "Defined Coily Twist-Out",
+    "category": "textured",
+    "lengths": [
+      "short",
+      "medium"
+    ],
+    "faceShapeWeights": {
+      "oval": 0.96,
+      "round": 0.86,
+      "square": 0.92,
+      "diamond": 0.9,
+      "heart": 0.9,
+      "oblong": 0.82
+    },
+    "hairTypeWeights": {
+      "straight": 0.24,
+      "wavy": 0.42,
+      "curly": 0.82,
+      "coily": 1.0
+    },
+    "densityWeights": {
+      "thin": 0.78,
+      "medium": 0.96,
+      "thick": 1.0
+    },
+    "maintenanceWeights": {
+      "low": 0.64,
+      "medium": 0.92,
+      "high": 0.98
+    },
+    "hairlineWeights": {
+      "receding": 0.88,
+      "high": 0.9,
+      "low": 0.86,
+      "balanced": 0.96
+    },
+    "beardFriendly": false,
+    "stylingMinutes": 15,
+    "products": [
+      "leave-in conditioner",
+      "twisting butter",
+      "lightweight sealing oil"
+    ],
+    "whyItWorks": {
+      "oval": "Even coily volume around the crown maintains balanced width-to-length proportions.",
+      "square": "The soft, rounded twist-out silhouette softens a wide bigonial line.",
+      "heart": "Added volume at the jaw and chin level balances a tapered lower face."
+    },
+    "geometryNote": "Shaping coily volume wider at the jaw and softer at the temples lets you add width exactly where the ratio CJR indicates taper.",
+    "avoidStyles": [
+      {
+        "name": "Wide blunt bob at cheek level",
+        "reason": "Adds width across the cheekbones, reinforcing a near-1.09 length-to-width ratio."
+      },
+      {
+        "name": "Sleek center-part with flat sides",
+        "reason": "Creates a horizontal silhouette that emphasizes roundness instead of adding height."
+      }
+    ],
+    "barber": {
+      "guardNumbers": "Scissor or clipper with comb attachment",
+      "fadeOrTaper": "Soft tapered neckline, no sharp fade",
+      "topLength": "3–5 in (7.5–12 cm) uniformly",
+      "layering": "Shape the dry coil perimeter into a soft rounded or gently oval outline",
+      "stylingScript": "Ask for a uniform 3–5 inch length with a softly shaped neckline and no harsh fade. Set with two-strand twists, then unravel for a full, defined twist-out."
+    },
+    "visualPrompt": "Medium-length defined two-strand twist-out with soft rounded coil volume"
+  },
+  {
+    "id": "botticelli-layers",
+    "name": "Shoulder-Length Botticelli Layers",
+    "category": "layers",
+    "lengths": [
+      "medium",
+      "long"
+    ],
+    "faceShapeWeights": {
+      "oval": 0.96,
+      "round": 0.78,
+      "square": 0.9,
+      "diamond": 0.92,
+      "heart": 0.9,
+      "oblong": 0.8
+    },
+    "hairTypeWeights": {
+      "straight": 0.98,
+      "wavy": 0.96,
+      "curly": 0.6,
+      "coily": 0.42
+    },
+    "densityWeights": {
+      "thin": 0.94,
+      "medium": 0.96,
+      "thick": 0.84
+    },
+    "maintenanceWeights": {
+      "low": 0.72,
+      "medium": 0.96,
+      "high": 0.9
+    },
+    "hairlineWeights": {
+      "receding": 0.66,
+      "high": 0.86,
+      "low": 0.94,
+      "balanced": 0.96
+    },
+    "beardFriendly": false,
+    "stylingMinutes": 9,
+    "products": [
+      "volumizing mousse",
+      "round brush",
+      "light-hold spray"
+    ],
+    "whyItWorks": {
+      "oval": "Bouncy, face-curving ends echo the natural oval silhouette.",
+      "heart": "Flip-out ends at the jaw add the lower-face width a V-shaped chin lacks.",
+      "diamond": "Fullness at chin level balances prominent cheekbones."
+    },
+    "geometryNote": "Curved, graduated ends sweep inward toward the chin, adding width at the lower third without widening the cheekbones.",
+    "avoidStyles": [
+      {
+        "name": "Wide blunt bob at cheek level",
+        "reason": "Adds width across the cheekbones, reinforcing a near-1.09 length-to-width ratio."
+      },
+      {
+        "name": "Sleek center-part with flat sides",
+        "reason": "Creates a horizontal silhouette that emphasizes roundness instead of adding height."
+      }
+    ],
+    "barber": {
+      "guardNumbers": "Scissor-only",
+      "fadeOrTaper": "Long internal layers with curved graduation",
+      "topLength": "Shoulder length",
+      "layering": "Layers curved inward toward the jaw, feather-cut ends, heavy point-cutting",
+      "stylingScript": "Ask for shoulder-length layers that curve inward at the ends (Botticelli style), with point-cut, feathered tips and no heavy blunt perimeter."
+    },
+    "visualPrompt": "Shoulder-length layered cut with soft inward-curving, bouncy ends"
+  },
+  {
+    "id": "side-swept-pixie",
+    "name": "Side-Swept Pixie",
+    "category": "crop",
+    "lengths": [
+      "short"
+    ],
+    "faceShapeWeights": {
+      "oval": 0.92,
+      "round": 0.86,
+      "square": 0.84,
+      "diamond": 0.96,
+      "heart": 0.98,
+      "oblong": 0.84
+    },
+    "hairTypeWeights": {
+      "straight": 0.96,
+      "wavy": 0.9,
+      "curly": 0.7,
+      "coily": 0.56
+    },
+    "densityWeights": {
+      "thin": 0.9,
+      "medium": 0.94,
+      "thick": 0.88
+    },
+    "maintenanceWeights": {
+      "low": 0.8,
+      "medium": 0.96,
+      "high": 0.9
+    },
+    "hairlineWeights": {
+      "receding": 0.82,
+      "high": 0.9,
+      "low": 0.86,
+      "balanced": 0.94
+    },
+    "beardFriendly": false,
+    "stylingMinutes": 5,
+    "products": [
+      "light wax",
+      "texturizing spray",
+      "soft-hold gel"
+    ],
+    "whyItWorks": {
+      "diamond": "A long diagonal side-swept bang bridges the narrow forehead and softens cheekbone width.",
+      "heart": "Asymmetry across the wide forehead draws the eye away from the pointed chin."
+    },
+    "geometryNote": "The long diagonal fringe visually widens a narrow forehead (FCR <0.90) and breaks the vertical chin-to-temple axis.",
+    "avoidStyles": [
+      {
+        "name": "Sharp buzz cut with hard line-up",
+        "reason": "Exposes and accentuates the already wide bigonial line and ~123° mandibular angle."
+      },
+      {
+        "name": "Blunt, straight-across chin-level bob",
+        "reason": "Echoes the horizontal jawline and makes the lower face look boxier."
+      }
+    ],
+    "barber": {
+      "guardNumbers": "Sides #1–#2 guard, top #3–#4 guard",
+      "fadeOrTaper": "Soft tapered nape, natural hairline",
+      "topLength": "2–3 in (5–7.5 cm) swept diagonally",
+      "layering": "Long asymmetric fringe, heavily point-cut, feathered behind the ear",
+      "stylingScript": "Ask for a pixie with a long, side-swept diagonal fringe that reaches past the eyebrow, tapered closely at the nape, and heavily textured with point-cutting."
+    },
+    "visualPrompt": "Short pixie with a long diagonal side-swept fringe and tapered nape"
+  },
+  {
+    "id": "high-pony-face-framing",
+    "name": "High Ponytail with Face-Framing Pieces",
+    "category": "updo",
+    "lengths": [
+      "long"
+    ],
+    "faceShapeWeights": {
+      "oval": 0.92,
+      "round": 0.9,
+      "square": 0.86,
+      "diamond": 0.56,
+      "heart": 0.52,
+      "oblong": 0.68
+    },
+    "hairTypeWeights": {
+      "straight": 0.98,
+      "wavy": 0.92,
+      "curly": 0.78,
+      "coily": 0.72
+    },
+    "densityWeights": {
+      "thin": 0.82,
+      "medium": 0.96,
+      "thick": 0.98
+    },
+    "maintenanceWeights": {
+      "low": 0.78,
+      "medium": 0.96,
+      "high": 0.88
+    },
+    "hairlineWeights": {
+      "receding": 0.54,
+      "high": 0.6,
+      "low": 0.94,
+      "balanced": 0.94
+    },
+    "beardFriendly": false,
+    "stylingMinutes": 8,
+    "products": [
+      "smoothing gel",
+      "elastic tie",
+      "edge control",
+      "shine spray"
+    ],
+    "whyItWorks": {
+      "round": "Crown height plus a sleek vertical sweep lengthens a compact L:W ratio.",
+      "oval": "Lift at the crown accentuates already balanced proportions."
+    },
+    "geometryNote": "Crown lift elongates the face vertically, so it suits compact or balanced ratios but exaggerates narrow/tapered upper faces.",
+    "avoidStyles": [
+      {
+        "name": "Sleek pulled-back styles with a high hairline",
+        "reason": "Exposes the full forehead-to-jaw taper (CJR >1.30) and emphasizes the pointed chin."
+      },
+      {
+        "name": "Feathered, very short temple fades",
+        "reason": "Narrows the upper face further, making the V-shaped lower face look sharper."
+      }
+    ],
+    "barber": {
+      "guardNumbers": "No clippers; scissor only",
+      "fadeOrTaper": "Smooth pulled-back perimeter",
+      "topLength": "Keep full length",
+      "layering": "Leave 2 loose face-framing pieces at the temples, soft layers at the crown",
+      "stylingScript": "Ask your stylist to cut soft crown layers for ponytail volume and leave two long face-framing pieces out when you pull hair back."
+    },
+    "visualPrompt": "Sleek high ponytail with crown lift and loose face-framing tendrils"
+  },
+  {
+    "id": "sleek-center-part-lob",
+    "name": "Sleek Center-Part Lob",
+    "category": "bob",
+    "lengths": [
+      "medium"
+    ],
+    "faceShapeWeights": {
+      "oval": 0.95,
+      "round": 0.62,
+      "square": 0.72,
+      "diamond": 0.78,
+      "heart": 0.72,
+      "oblong": 0.64
+    },
+    "hairTypeWeights": {
+      "straight": 1.0,
+      "wavy": 0.84,
+      "curly": 0.52,
+      "coily": 0.4
+    },
+    "densityWeights": {
+      "thin": 0.88,
+      "medium": 0.96,
+      "thick": 0.9
+    },
+    "maintenanceWeights": {
+      "low": 0.76,
+      "medium": 0.96,
+      "high": 0.88
+    },
+    "hairlineWeights": {
+      "receding": 0.56,
+      "high": 0.64,
+      "low": 0.94,
+      "balanced": 0.96
+    },
+    "beardFriendly": false,
+    "stylingMinutes": 8,
+    "products": [
+      "heat protectant",
+      "smoothing serum",
+      "flat iron"
+    ],
+    "whyItWorks": {
+      "oval": "A clean, symmetrical long bob complements balanced horizontal and vertical proportions."
+    },
+    "geometryNote": "A straight vertical center line and blunt ends emphasize symmetry — flattering on balanced oval faces, risky on wide or very long faces.",
+    "avoidStyles": [
+      {
+        "name": "Wide blunt bob at cheek level",
+        "reason": "Adds width across the cheekbones, reinforcing a near-1.09 length-to-width ratio."
+      },
+      {
+        "name": "Sleek center-part with flat sides",
+        "reason": "Creates a horizontal silhouette that emphasizes roundness instead of adding height."
+      }
+    ],
+    "barber": {
+      "guardNumbers": "Scissor-only, no layers",
+      "fadeOrTaper": "Clean blunt perimeter",
+      "topLength": "Just past the shoulders (lob)",
+      "layering": "One-length cut, razor-straight ends, no face-framing layers",
+      "stylingScript": "Ask for a one-length long bob (lob) just past the shoulders with a precise center part and zero layering. Keep ends blunt and sleek."
+    },
+    "visualPrompt": "Sleek, one-length center-parted long bob just past the shoulders"
+  },
+  {
+    "id": "textured-flow-mop",
+    "name": "Textured Flow / Mop Top",
+    "category": "textured",
+    "lengths": [
+      "short",
+      "medium"
+    ],
+    "faceShapeWeights": {
+      "oval": 0.92,
+      "round": 0.82,
+      "square": 0.84,
+      "diamond": 0.88,
+      "heart": 0.94,
+      "oblong": 0.96
+    },
+    "hairTypeWeights": {
+      "straight": 0.82,
+      "wavy": 1.0,
+      "curly": 0.86,
+      "coily": 0.56
+    },
+    "densityWeights": {
+      "thin": 0.86,
+      "medium": 0.98,
+      "thick": 0.94
+    },
+    "maintenanceWeights": {
+      "low": 0.94,
+      "medium": 0.96,
+      "high": 0.62
+    },
+    "hairlineWeights": {
+      "receding": 0.74,
+      "high": 0.84,
+      "low": 0.9,
+      "balanced": 0.96
+    },
+    "beardFriendly": true,
+    "stylingMinutes": 3,
+    "products": [
+      "sea salt spray",
+      "hair oil",
+      "leave-in conditioner"
+    ],
+    "whyItWorks": {
+      "oblong": "A mid-length fringe cuts the vertical line without adding crown height.",
+      "heart": "Soft, eye-grazing layers add width across the temples and forehead."
+    },
+    "geometryNote": "Medium-length, air-dried layers with a brow-skimming fringe reduce apparent length and add soft horizontal width.",
+    "avoidStyles": [
+      {
+        "name": "Long sleek center part with no fringe",
+        "reason": "Extends the already high L:W ratio (>1.24) into a taller vertical line."
+      },
+      {
+        "name": "Tight, flat sides with tall quiff",
+        "reason": "Adds vertical height at the crown while removing side width — the wrong direction for an oblong face."
+      }
+    ],
+    "barber": {
+      "guardNumbers": "Scissor-only with light texturizing",
+      "fadeOrTaper": "Natural, un-tapered perimeter around the ears",
+      "topLength": "3–4 in (7.5–10 cm) all over",
+      "layering": "Point-cut curtain fringe and gentle layering through the ends",
+      "stylingScript": "Ask for a medium-length, shaggy flow that covers the ears with a fringe grazing the eyebrows. Point-cut the ends for movement — no skin fade and no harsh part."
+    },
+    "visualPrompt": "Effortless medium-length flow with a brow-skimming textured fringe"
+  },
+  {
+    "id": "crown-volume-pompadour",
+    "name": "Crown Volume Pompadour",
+    "category": "part",
+    "lengths": [
+      "short"
+    ],
+    "faceShapeWeights": {
+      "oval": 0.9,
+      "round": 0.98,
+      "square": 0.84,
+      "diamond": 0.76,
+      "heart": 0.74,
+      "oblong": 0.58
+    },
+    "hairTypeWeights": {
+      "straight": 0.98,
+      "wavy": 0.88,
+      "curly": 0.54,
+      "coily": 0.46
+    },
+    "densityWeights": {
+      "thin": 0.82,
+      "medium": 0.96,
+      "thick": 0.96
+    },
+    "maintenanceWeights": {
+      "low": 0.42,
+      "medium": 0.84,
+      "high": 1.0
+    },
+    "hairlineWeights": {
+      "receding": 0.48,
+      "high": 0.54,
+      "low": 0.92,
+      "balanced": 0.96
+    },
+    "beardFriendly": true,
+    "stylingMinutes": 12,
+    "products": [
+      "strong-hold pomade",
+      "blow dryer",
+      "round brush",
+      "fine-mist spray"
+    ],
+    "whyItWorks": {
+      "round": "Maximum crown height increases the L:W ratio toward 1.16 and slims the cheeks."
+    },
+    "geometryNote": "Swept-back height at the front crown is the strongest vertical-lengthening tool for compact, round proportions.",
+    "avoidStyles": [
+      {
+        "name": "Wide blunt bob at cheek level",
+        "reason": "Adds width across the cheekbones, reinforcing a near-1.09 length-to-width ratio."
+      },
+      {
+        "name": "Sleek center-part with flat sides",
+        "reason": "Creates a horizontal silhouette that emphasizes roundness instead of adding height."
+      }
+    ],
+    "barber": {
+      "guardNumbers": "Sides #1–#2 guard, top #5–#6 guard",
+      "fadeOrTaper": "Mid skin fade or tight scissor taper",
+      "topLength": "3–4 in (7.5–10 cm) swept up and back",
+      "layering": "Long top with graduated length toward the crown, no blunt layers",
+      "stylingScript": "Ask for a high-volume pompadour: a tight taper or mid fade on the sides and 3–4 inches on top, blown up and back with a round brush and finished with pomade."
+    },
+    "visualPrompt": "High swept-back pompadour with tightly tapered sides and glossy finish"
+  },
+  {
+    "id": "protective-updo-twists",
+    "name": "Protective Twist Updo",
+    "category": "updo",
+    "lengths": [
+      "medium",
+      "long"
+    ],
+    "faceShapeWeights": {
+      "oval": 0.92,
+      "round": 0.88,
+      "square": 0.9,
+      "diamond": 0.84,
+      "heart": 0.86,
+      "oblong": 0.8
+    },
+    "hairTypeWeights": {
+      "straight": 0.44,
+      "wavy": 0.6,
+      "curly": 0.9,
+      "coily": 1.0
+    },
+    "densityWeights": {
+      "thin": 0.8,
+      "medium": 0.96,
+      "thick": 0.98
+    },
+    "maintenanceWeights": {
+      "low": 0.94,
+      "medium": 0.96,
+      "high": 0.76
+    },
+    "hairlineWeights": {
+      "receding": 0.94,
+      "high": 0.96,
+      "low": 0.88,
+      "balanced": 0.94
+    },
+    "beardFriendly": false,
+    "stylingMinutes": 20,
+    "products": [
+      "leave-in conditioner",
+      "twisting cream",
+      "lightweight oil",
+      "satin scarf"
+    ],
+    "whyItWorks": {
+      "round": "Crown height with a slim, gathered perimeter elongates compact proportions.",
+      "oval": "A balanced crown silhouette keeps natural proportions intact."
+    },
+    "geometryNote": "Gathering length into a crown updo adds controlled vertical height while leaving the cheek and jaw outline clean.",
+    "avoidStyles": [
+      {
+        "name": "Long sleek center part with no fringe",
+        "reason": "Extends the already high L:W ratio (>1.24) into a taller vertical line."
+      },
+      {
+        "name": "Tight, flat sides with tall quiff",
+        "reason": "Adds vertical height at the crown while removing side width — the wrong direction for an oblong face."
+      }
+    ],
+    "barber": {
+      "guardNumbers": "No clippers; protective styling",
+      "fadeOrTaper": "Clean edges, no tight tension at the temples",
+      "topLength": "Natural length retained",
+      "layering": "Two-strand twists gathered into a low or crown updo; leave soft tendrils",
+      "stylingScript": "Ask for a protective twist updo with crown lift and a few loose face-framing tendrils. Keep the edges soft and avoid tight tension around the hairline."
+    },
+    "visualPrompt": "Protective two-strand twist updo gathered at the crown with soft tendrils"
+  },
+  {
+    "id": "long-v-cut-layers",
+    "name": "Long V-Cut Layers",
+    "category": "long",
+    "lengths": [
+      "long"
+    ],
+    "faceShapeWeights": {
+      "oval": 0.94,
+      "round": 0.76,
+      "square": 0.84,
+      "diamond": 0.8,
+      "heart": 0.82,
+      "oblong": 0.62
+    },
+    "hairTypeWeights": {
+      "straight": 1.0,
+      "wavy": 0.94,
+      "curly": 0.72,
+      "coily": 0.52
+    },
+    "densityWeights": {
+      "thin": 0.86,
+      "medium": 0.96,
+      "thick": 0.98
+    },
+    "maintenanceWeights": {
+      "low": 0.7,
+      "medium": 0.96,
+      "high": 0.9
+    },
+    "hairlineWeights": {
+      "receding": 0.68,
+      "high": 0.88,
+      "low": 0.94,
+      "balanced": 0.96
+    },
+    "beardFriendly": false,
+    "stylingMinutes": 9,
+    "products": [
+      "heat protectant",
+      "lightweight serum",
+      "wide-tooth comb"
+    ],
+    "whyItWorks": {
+      "oval": "A long V silhouette complements balanced width and length.",
+      "square": "Soft inward-tapering ends draw attention away from a wide jaw."
+    },
+    "geometryNote": "A pronounced V perimeter elongates the silhouette; best for balanced or wide faces, not faces that are already long.",
+    "avoidStyles": [
+      {
+        "name": "Long sleek center part with no fringe",
+        "reason": "Extends the already high L:W ratio (>1.24) into a taller vertical line."
+      },
+      {
+        "name": "Tight, flat sides with tall quiff",
+        "reason": "Adds vertical height at the crown while removing side width — the wrong direction for an oblong face."
+      }
+    ],
+    "barber": {
+      "guardNumbers": "Scissor-only",
+      "fadeOrTaper": "Long, strong V graduation",
+      "topLength": "Mid-back to waist",
+      "layering": "Continuous diagonal layers forming a V from cheekbones to center back",
+      "stylingScript": "Ask for a long V-cut with continuous diagonal layers from the cheekbones down to a central point at the back. Keep the front pieces long and avoid short crown layers."
+    },
+    "visualPrompt": "Very long hair cut into a dramatic V-shape with sleek diagonal layers"
+  }
+]

@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+.gradle/
+android/.gradle/
+android/app/build/
+android/app/src/main/assets/public/
+android/**/build/
+build/
+.env*
+*.apk
+.idea/
+android/local.properties
+tsconfig.tsbuildinfo
